@@ -26,7 +26,7 @@ export default function AddArticle() {
       const id = currentUser?._id || currentUser?.userId;
       const articleObj = { ...data, author: id };
       let res = await axios.post(
-        "http://localhost:3000/author-api/articles",
+        "https://blogapp-backend-rmdp.onrender.com/author-api/articles",
         articleObj,
         { withCredentials: true }
       );

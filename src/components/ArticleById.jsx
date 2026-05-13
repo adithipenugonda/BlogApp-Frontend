@@ -27,7 +27,7 @@ function ArticleById() {
     async function fetchArticle() {
       try {
         const res = await axios.get(
-          `http://localhost:3000/common-api/articles/${id}`,
+          `https://blogapp-backend-rmdp.onrender.com/common-api/articles/${id}`,
           { withCredentials: true }
         );
         setArticle(res.data.payload);
@@ -46,7 +46,7 @@ function ArticleById() {
     setCommentLoading(true);
     try {
       const res = await axios.put(
-        "http://localhost:3000/user-api/articles",
+        "https://blogapp-backend-rmdp.onrender.com/user-api/articles",
         {
           articleId: id,
           user: currentUser?._id || currentUser?.userId,

@@ -22,7 +22,7 @@ function UserDashboard() {
       try {
 
         const res = await axios.get(
-          "http://localhost:3000/user-api/articles",
+          "https://blogapp-backend-rmdp.onrender.com/user-api/articles",
           { withCredentials: true }
         );
 

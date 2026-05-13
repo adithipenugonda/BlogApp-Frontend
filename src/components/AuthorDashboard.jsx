@@ -19,7 +19,7 @@ function AuthorDashboard() {
     async function getData() {
       try {
         const id = currentUser?._id || currentUser?.userId;
-        let res = await axios.get(`http://localhost:3000/author-api/articles/${id}`, { withCredentials: true })
+        let res = await axios.get(`https://blogapp-backend-rmdp.onrender.com/author-api/articles/${id}`, { withCredentials: true })
         let articleObj = res.data.payload
         setArticles([...articleObj])
       } catch (err) {
